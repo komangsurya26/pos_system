@@ -1,0 +1,7 @@
+{
+    "Product": true,
+    "Inventory": true,
+    "Sales": true,
+    "Report": true,
+    "UserManagement": true
+}
