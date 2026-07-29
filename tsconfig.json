@@ -1,11 +1,9 @@
 {
     "compilerOptions": {
         "allowJs": false,
-        "baseUrl": ".",
         "composite": true,
         "esModuleInterop": true,
         "forceConsistentCasingInFileNames": true,
-        "ignoreDeprecations": "5.0",
         "isolatedModules": true,
         "lib": ["ES2022", "DOM", "DOM.Iterable"],
         "module": "ESNext",
@@ -24,6 +22,6 @@
         "env.d.ts",
         "resources/js/**/*.ts",
         "resources/js/**/*.vue",
-        "vite.config.js"
+        "vite.config.ts"
     ]
 }
